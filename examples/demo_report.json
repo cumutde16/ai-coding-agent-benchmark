@@ -1,0 +1,70 @@
+[
+  {
+    "candidate": "reference.py",
+    "task": "deduplicate",
+    "passed": 5,
+    "total": 5,
+    "score": 1,
+    "cases": [
+      {
+        "case": "repeated",
+        "status": "pass",
+        "seconds": 0.7289
+      },
+      {
+        "case": "empty",
+        "status": "pass",
+        "seconds": 0.7306
+      },
+      {
+        "case": "negative",
+        "status": "pass",
+        "seconds": 0.6212
+      },
+      {
+        "case": "already_unique",
+        "status": "pass",
+        "seconds": 0.6742
+      },
+      {
+        "case": "all_equal",
+        "status": "pass",
+        "seconds": 0.6846
+      }
+    ]
+  },
+  {
+    "candidate": "flawed.py",
+    "task": "deduplicate",
+    "passed": 3,
+    "total": 5,
+    "score": 0.6,
+    "cases": [
+      {
+        "case": "repeated",
+        "status": "incorrect",
+        "seconds": 0.6566
+      },
+      {
+        "case": "empty",
+        "status": "pass",
+        "seconds": 0.6413
+      },
+      {
+        "case": "negative",
+        "status": "pass",
+        "seconds": 0.604
+      },
+      {
+        "case": "already_unique",
+        "status": "incorrect",
+        "seconds": 0.716
+      },
+      {
+        "case": "all_equal",
+        "status": "pass",
+        "seconds": 0.6624
+      }
+    ]
+  }
+]
