@@ -1,0 +1,1 @@
+{"brief":"Return unique integers in original order.","cases":[{"name":"repeated","input":[3,1,3,2,1],"expected":[3,1,2]},{"name":"empty","input":[],"expected":[]},{"name":"negative","input":[-1,0,-1,2],"expected":[-1,0,2]},{"name":"already_unique","input":[4,2,1],"expected":[4,2,1]},{"name":"all_equal","input":[7,7,7],"expected":[7]}]}
